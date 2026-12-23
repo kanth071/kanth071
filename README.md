@@ -1,271 +1,85 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=20&duration=3400&pause=1600&color=D4AF37&background=00000000&center=true&vCenter=true&repeat=true&width=780&height=70&lines=Turning+research+into+intelligent+systems+that+solve+real-world+problems." alt="mission" />
-
-<br/>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&style=italic&weight=500&size=16&duration=1&pause=1000000&color=4F8EF7&background=00000000&center=true&width=560&height=28&lines=Code+with+precision.+Research+with+curiosity.+Build+for+impact." alt="motto" />
-
-<br/>
-
 # Lakshmi Kanth Pulipaka
 
-<img src="https://img.shields.io/badge/AI%2FML_ENGINEER-141B2D?style=for-the-badge&labelColor=141B2D&color=4F8EF7"/> <img src="https://img.shields.io/badge/COMPUTER_VISION-141B2D?style=for-the-badge&labelColor=141B2D&color=2EC4B6"/> <img src="https://img.shields.io/badge/OPEN_SOURCE-141B2D?style=for-the-badge&labelColor=141B2D&color=D4AF37"/>
+### AI/ML Engineer · Computer Vision · Deep Learning
 
-<sub>🏅 Google BigCode Program &nbsp;•&nbsp; 💼 4+ Internships &nbsp;•&nbsp; 🚀 SparkTank Finalist &nbsp;•&nbsp; 🔬 Research Intern @ IIT Ropar &nbsp;•&nbsp; 🌐 Aspire Leaders Finalist &nbsp;•&nbsp; 📊 Summer Projects '26 @ IIT Guwahati</sub>
+*Turning research into intelligent systems that solve real-world problems.*
 
-<br/><br/>
-
-<a href="#-about-me"><img src="https://img.shields.io/badge/About-4F8EF7?style=flat-square"/></a>
-<a href="#-snapshot"><img src="https://img.shields.io/badge/Snapshot-2EC4B6?style=flat-square"/></a>
-<a href="#-skill-tree"><img src="https://img.shields.io/badge/Skill%20Tree-A78BFA?style=flat-square"/></a>
-<a href="#-tech-arsenal"><img src="https://img.shields.io/badge/Tech%20Arsenal-D4AF37?style=flat-square"/></a>
-<a href="#-journey"><img src="https://img.shields.io/badge/Journey-4F8EF7?style=flat-square"/></a>
-<a href="#-live-stats"><img src="https://img.shields.io/badge/Live%20Stats-2EC4B6?style=flat-square"/></a>
-<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-A78BFA?style=flat-square"/></a>
-<a href="#-lets-connect"><img src="https://img.shields.io/badge/Connect-D4AF37?style=flat-square"/></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanth071)
 
 </div>
 
-<br/>
+---
 
-<a id="-about-me"></a>
 ## About Me
 
-I'm a pre-final-year **B.Tech in AI & ML** student at **Vishnu Institute of Technology** (CGPA `8.78/10`), currently a **Research Intern at the VLED Lab, IIT Ropar**, contributing to open-source AI/ML projects — alongside a graph-based ML project for large-scale relational data at **IIT Guwahati**. I like problems that involve a graph, a deadline, and a model that refuses to converge on the first try.
+I am a pre-final-year **B.Tech student in AI & ML** at **Vishnu Institute of Technology** (CGPA 8.78/10) and a **Research Intern at the VLED Lab, IIT Ropar**, contributing to open-source AI/ML projects. I also work on graph-based machine learning for large-scale relational data at **IIT Guwahati**.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Building:** deep learning and computer vision systems that are ready for real use
+- **Learning:** MLOps, system design and scalable model deployment
+- **Open to:** open-source AI/ML and data science collaborations
 
-🔵 &nbsp;**Building** — deep learning & computer vision systems that ship, not just notebooks that run
+## Highlights
 
-🟢 &nbsp;**Learning** — MLOps, system design, scalable model deployment
-
-🟣 &nbsp;**Researching** — graph-based ML for relational data @ IIT Guwahati
-
-🟡 &nbsp;**Open to** — open-source AI/ML & data science collaborations
-
-</td>
-<td width="50%" valign="top">
-
-🔵 &nbsp;**Need help with** — scaling ML models for production
-
-🟢 &nbsp;**Ask me about** — Computer Vision, Deep Learning, Graph Analytics, Python for ML
-
-🟣 &nbsp;**Currently** — Pre-final-year B.Tech, AI & ML — CGPA `8.78/10`
-
-🟡 &nbsp;**Fun fact** — I'll happily burn an hour of compute for one extra point of accuracy
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<a id="-snapshot"></a>
-## Snapshot
-
-<div align="center">
-
-| | |
+| Recognition | Experience |
 |:--|:--|
-| **Role** | AI / ML Engineer |
-| **Institution** | Vishnu Institute of Technology |
-| **Year** | Pre-Final Year (3rd Year) |
-| **CGPA** | `8.78 / 10` |
-| **Current Focus** | Summer Research Intern @ VLED Lab, IIT Ropar |
-| **Strength** | Squeezing one more % of accuracy out of any model |
-| **Recognition** | Google BigCode Program — selected for DSA & algorithmic problem-solving |
+| Google BigCode Program (DSA and algorithms) | Research Intern, VLED Lab, IIT Ropar |
+| SparkTank Finalist | Summer Projects '26, IIT Guwahati |
+| Aspire Leaders Finalist | 4+ internships |
 
-</div>
-
-**Core Skills**
-
-| Skill | Proficiency | Level |
-|:--|:--|:--|
-| Python for ML | `████████████████████` 95% | Expert |
-| Data Analysis / EDA | `████████████████████` 95% | Expert |
-| Computer Vision | `█████████████████░░░` 85% | Advanced |
-| Deep Learning | `████████████████░░░░` 80% | Advanced |
-| DSA & Software Dev | `████████████████░░░░` 80% | Proficient |
-
-<br/>
-
-<a id="-skill-tree"></a>
-## Skill Tree
-
-*Unlocked skills feed into the next tier — the frontier node is where I'm actively grinding XP right now.*
-
-```mermaid
-flowchart TD
-A[["Foundations<br/>Python · Math · DSA"]] --> B[["Core ML<br/>NumPy · Pandas · scikit-learn"]]
-B --> C[["Deep Learning<br/>TensorFlow"]]
-C --> D[["Computer Vision<br/>OpenCV · YOLOv8 · MediaPipe"]]
-C --> E[["Applied Systems<br/>FastAPI · Streamlit · Power BI"]]
-D --> F(("Open-Source Contributions<br/>VLED Lab, IIT Ropar"))
-D --> I(("Graph-Based ML<br/>IIT Guwahati"))
-E --> G(("MLOps & System Design<br/>in progress"))
-F --> H{{"Production-Grade AI"}}
-I --> H
-G -.-> H
-
-classDef unlocked fill:#4F8EF7,stroke:#0D1117,color:#0D1117,stroke-width:2px;
-classDef mastered fill:#2EC4B6,stroke:#0D1117,color:#0D1117,stroke-width:2px;
-classDef inprogress fill:#0D1117,stroke:#F4B740,color:#F4B740,stroke-width:2px,stroke-dasharray:4 3;
-classDef frontier fill:#141B2D,stroke:#A78BFA,color:#A78BFA,stroke-width:3px;
-
-class A,B unlocked;
-class C,D,F mastered;
-class E,G,I inprogress;
-class H frontier;
-```
-
-<br/>
-
-<a id="-tech-arsenal"></a>
-## Tech Arsenal
-
-<div align="center">
-
-**Languages**
-<img src="https://skillicons.dev/icons?i=python,java,c,mysql" />
-
-**ML & Data Science**
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,pandas" />
-
-**Computer Vision**
-<img src="https://skillicons.dev/icons?i=opencv" /> &nbsp;
-<img src="https://img.shields.io/badge/YOLOv8-111827?style=for-the-badge&logo=yolo&logoColor=00FFFF"/> &nbsp;
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-
-**Backend & Deployment**
-<img src="https://skillicons.dev/icons?i=fastapi" /> &nbsp;
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/> &nbsp;
-<img src="https://img.shields.io/badge/REST%20APIs-4F8EF7?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-**Data Visualization**
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/> &nbsp;
-<img src="https://skillicons.dev/icons?i=matplotlib" /> &nbsp;
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-
-**Cloud & Dev Tools**
-<img src="https://skillicons.dev/icons?i=gcp,git,github,jupyter" />
-
-</div>
-
-<br/>
-
-<a id="-journey"></a>
-## Journey
-
-*How the CGPA, the internships, and the research fellowship actually line up.*
-
-<div align="center">
-
-<img src="journey-infographic.svg" width="100%" alt="My Journey — 2024 Foundation, 2025 Breakthroughs, 2026 Now"/>
-
-</div>
-
-<br/>
-
-<a id="-live-stats"></a>
-## Live Stats
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=kanth071&label=PROFILE+VIEWS&color=4F8EF7&style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/kanth071?label=FOLLOWERS&style=for-the-badge&labelColor=141B2D&color=4F8EF7" alt="followers"/>
-
-<br/><br/>
-
-
-<img src="https://img.shields.io/badge/TOTAL_CONTRIBUTIONS_2026-380-4F8EF7?style=for-the-badge&labelColor=141B2D" alt="total contributions 2026"/>
-<img src="https://img.shields.io/badge/LAST_365_DAYS-391-2EC4B6?style=for-the-badge&labelColor=141B2D" alt="contributions last 365 days"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kanth071&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4F8EF7&text_color=C9D1D9&icon_color=2EC4B6&border_color=141B2D" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanth071&layout=compact&hide_border=true&bg_color=0D1117&title_color=4F8EF7&text_color=C9D1D9&border_color=141B2D" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=kanth071&theme=algolia&no-frame=true&row=1&column=7" />
-
-**🐍 Contribution Snake**
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake.svg" />
-<img src="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake"/>
-</picture>
-
-</div>
-
-<br/>
-
-<a id="-featured-projects"></a>
 ## Featured Projects
 
-<table>
-<tr>
-<th>Project</th>
-<th>Description</th>
-<th>Stack</th>
-</tr>
-<tr>
-<td><b>Smoking Detection</b></td>
-<td>Computer-vision system that flags smoking activity in real time from camera feeds, built for public-space and campus compliance monitoring.</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/><br/><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/><br/><img src="https://img.shields.io/badge/YOLO-111827?style=flat-square"/></td>
-</tr>
-<tr>
-<td><b>Brain Tumor Detection</b></td>
-<td>Deep-learning pipeline that classifies brain MRI scans to flag tumor regions, built to assist radiological screening workflows.</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/><br/><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/><br/><img src="https://img.shields.io/badge/CNN-A78BFA?style=flat-square"/></td>
-</tr>
-<tr>
-<td><b>Campus Eye</b></td>
-<td>Real-time AI surveillance and campus monitoring dashboard for traffic-violation detection using YOLOv8, with automated event logging.</td>
-<td><img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square"/><br/><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/><br/><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/></td>
-</tr>
-<tr>
-<td><b>Onion Grading</b></td>
-<td>Computer-vision quality-grading system that classifies onions by size and surface defects to automate agricultural sorting.</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/><br/><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/><br/><img src="https://img.shields.io/badge/CNN-A78BFA?style=flat-square"/></td>
-</tr>
-<tr>
-<td><b>Delivery ETA Optimization</b></td>
-<td>Graph-analytics logistics platform predicting delivery ETAs and detecting bottleneck hubs — 96%+ accuracy via Gradient Boosting, plus Dijkstra/A* route optimization and SLA breach monitoring.</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/><br/><img src="https://img.shields.io/badge/Graph%20Analytics-2EC4B6?style=flat-square"/><br/><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></td>
-</tr>
-<tr>
-<td><b>Bed Prediction</b></td>
-<td>Hospital bed demand forecasting platform using XGBoost, Random Forest, and Prophet for ICU/ward/emergency forecasting — 90% average accuracy with a live occupancy dashboard.</td>
-<td><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/><br/><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/><br/><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></td>
-</tr>
-</table>
+| Project | Description | Stack |
+|:--|:--|:--|
+| **Delivery ETA Optimization** | ETA prediction and bottleneck hub detection with 96%+ accuracy, Dijkstra/A* routing and SLA breach monitoring | Python, Gradient Boosting, Streamlit |
+| **Hospital Bed Prediction** | ICU, ward and emergency demand forecasting with 90% average accuracy and a live dashboard | XGBoost, Random Forest, Prophet, Streamlit |
+| **Campus Eye** | Real-time traffic-violation detection with automated event logging | YOLOv8, OpenCV, FastAPI |
+| **Brain Tumor Detection** | MRI scan classification to support radiological screening | Python, TensorFlow, CNN |
+| **Onion Grading** | Size and surface-defect grading for automated agricultural sorting | Python, OpenCV, CNN |
+| **Smoking Detection** | Real-time smoking detection from camera feeds | Python, OpenCV, YOLO |
 
-> Pin these repos on your profile for one-click access to source code, and swap the placeholder tech tags above for your exact stack where noted.
+<p align="right"><a href="https://github.com/kanth071?tab=repositories">View all repositories →</a></p>
 
-<br/>
-
-<a id="-lets-connect"></a>
-## Let's Connect
+## Tech Stack
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/kanth071"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,c,mysql" alt="Python, Java, C, MySQL" />
 
-<br/><br/>
+**Machine Learning and Computer Vision**<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="TensorFlow, scikit-learn, OpenCV" />
 
-Ready to collaborate on data-driven projects, AI/ML solutions, or research ideas? Let's turn raw data into real-world impact.
+NumPy · Pandas · YOLOv8 · MediaPipe
+
+**Deployment, Visualization and Tools**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,gcp,git,github" alt="FastAPI, Google Cloud, Git, GitHub" />
+
+Streamlit · Power BI · Matplotlib · Plotly · Jupyter
 
 </div>
 
-<br/>
+## Journey
 
-<a id="-what-keeps-me-building"></a>
+<div align="center">
+<img src="journey-infographic.svg" width="100%" alt="Journey from 2024 to 2026" />
+</div>
+
+## GitHub Activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph animation" />
+</picture>
+</div>
+
+---
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&style=italic&weight=600&size=24&pause=100000&color=D4AF37&background=141B2Dff&center=true&vCenter=true&width=760&height=70&lines=%22Face+the+Failure%2C+Until+The+Failure+Fails+to+Face+You%22" alt="quote banner"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Georgia&style=italic&weight=600&size=24&pause=100000&color=D4AF37&background=141B2Dff&center=true&vCenter=true&width=760&height=70&lines=%22Face+the+Failure%2C+Until+The+Failure+Fails+to+Face+You%22" alt="Face the Failure, Until The Failure Fails to Face You" />
 
 </div>
