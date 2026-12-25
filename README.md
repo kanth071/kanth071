@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2EC4B6&height=220&section=header&text=Lakshmi%20Kanth%20Pulipaka&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Graph%20ML&descAlignY=57" alt="Lakshmi Kanth Pulipaka"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2EC4B6&height=220&section=header&text=Lakshmi%20Kanth%20Pulipaka&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Open%20Source&descAlignY=57" alt="Lakshmi Kanth Pulipaka"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=4F8EF7&center=true&vCenter=true&width=650&lines=Turning+research+into+intelligent+systems;Computer+Vision+%7C+Deep+Learning+%7C+Graph+ML;Code+with+precision.+Build+for+impact." alt="Turning research into intelligent systems"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=4F8EF7&center=true&vCenter=true&width=650&lines=Turning+research+into+intelligent+systems;Computer+Vision+%7C+Deep+Learning+%7C+Open+Source;Code+with+precision.+Build+for+impact." alt="Turning research into intelligent systems"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanth071)
@@ -14,7 +14,7 @@
 <a id="about"></a>
 ## 👨‍💻 About
 
-I am an **AI & ML undergraduate** at Vishnu Institute of Technology who likes turning research ideas into systems people can use. My work sits where **computer vision, deep learning and graph analytics** meet real problems in healthcare, logistics, agriculture and public safety.
+I am an **AI & ML undergraduate** at Vishnu Institute of Technology who likes turning research ideas into systems people can use. My work sits where **computer vision, deep learning and graph analytics** meet real problems in healthcare, logistics and public safety.
 
 | | |
 |:--|:--|
@@ -26,29 +26,90 @@ I am an **AI & ML undergraduate** at Vishnu Institute of Technology who likes tu
 **Recognition:** Google BigCode Program · SparkTank Finalist · Aspire Leaders Finalist · 4+ Internships
 
 <a id="journey"></a>
-## 🧭 Journey
+## Journey
+
+*Academic foundations → Technical development → Research experience → Research contributions → Advanced AI research and engineering*
+
+### 01 · Journey Overview
 
 ```mermaid
-timeline
-    title From Foundations to Research
-    2024 : Python, Math, DSA : Building the base
-    2025 : Deep Learning : Computer Vision projects
-    2026 : Research Intern, IIT Ropar : Graph ML, IIT Guwahati
-    Next : MLOps : Production-grade AI
+flowchart TD
+    A["<b>2024 · FOUNDATIONS</b><br/>Programming, mathematics and problem solving"]
+    B["<b>2025 · TECHNICAL EVOLUTION</b><br/>Machine learning, deep learning and computer vision"]
+    C["<b>2026 · RESEARCH AND INNOVATION</b><br/>IIT Ropar · IIT Guwahati<br/>Three research manuscripts"]
+    D["<b>2027–2028 · FUTURE DIRECTION</b><br/>Research internships · Advanced AI research<br/>Production-grade engineering"]
+    A --> B --> C -.-> D
+
+    classDef done fill:#161B22,stroke:#8B949E,color:#E6EDF3,stroke-width:1px
+    classDef key fill:#0D2240,stroke:#58A6FF,color:#FFFFFF,stroke-width:4px
+    classDef future fill:#0D1117,stroke:#8B949E,color:#C9D1D9,stroke-dasharray:6 4
+    class A,B done
+    class C key
+    class D future
 ```
 
-### Challenges that shaped me
+<sub>Solid line: completed or in progress · Dashed line: future ambition</sub>
 
-- **When a model would not converge,** the answer was patience: inspect the data, simplify, and change one variable at a time.
-- **When accuracy stalled,** I learned to ask whether another percent would matter to a real user.
-- **When a notebook was not enough,** I started learning APIs, deployment and system design.
+### 02 · Academic & Technical Evolution
 
-<a id="interests"></a>
-## 🔬 Research Interests
+**B.Tech, Artificial Intelligence and Machine Learning** · Vishnu Institute of Technology, Bhimavaram · 2024–2028
 
-| 👁️ Computer Vision | 🕸️ Graph Machine Learning | 🏥 Applied AI |
+| Stage | Focus | Capabilities |
 |:--|:--|:--|
-| Detection, classification and visual quality grading | Relational data, network analysis and route optimization | Healthcare, logistics, agriculture and campus safety |
+| **2024**<br>Foundations | Building computational, mathematical and programming strength | Python, C, Java fundamentals, mathematics and statistics, data structures and algorithms, problem solving, first exploration of AI/ML |
+| **2025**<br>Applied AI | Moving from theory to practical model development | Machine learning, deep learning, CNNs, computer vision, image processing, OpenCV, NumPy, Pandas, scikit-learn, experimentation |
+| **2026**<br>Research | Specializing in intelligent vision and research methods | Object detection and tracking (YOLO, ByteTrack, SORT), face recognition (InsightFace, ArcFace), Vision Transformers, medical image analysis, graph ML, model evaluation |
+
+### 03 · Research Journey
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub><b>2026 · RESEARCH INTERNSHIP</b></sub><br>
+<b>IIT Ropar · VLED Lab</b><br><br>
+Research internship with contributions to open-source AI/ML.
+</td>
+<td width="50%" valign="top">
+<sub><b>2026 · SUMMER PROJECTS</b></sub><br>
+<b>IIT Guwahati</b><br><br>
+Graph machine learning research on large-scale relational data.
+</td>
+</tr>
+</table>
+
+**Interests:** Computer Vision · Deep Learning · Intelligent Vision Systems · Medical Image Analysis · Graph Machine Learning · Real-Time Detection and Tracking · Advanced Neural Architectures · Scalable AI Systems
+
+### 04 · Research Publications
+
+| Paper | Domain | Status | Year | Link |
+|:--|:--|:--|:-:|:-:|
+| **ClinicTrack:** Portable Clinic Visitor Intelligence | Computer vision for healthcare operations | Manuscript · status to be confirmed | 2026 | To be added |
+| **Detecting Copy-Move Tampering in Digital Images through a Fused SIFT and Siamese Convolutional Network Pipeline** | Digital image forensics | Manuscript · status to be confirmed | 2026 | To be added |
+| **OralGrade:** oral cancer histopathological grade classification | Medical image analysis | Manuscript · status to be confirmed | 2026 | To be added |
+
+### 05 · Professional Experience
+
+| Role | Organization | Period |
+|:--|:--|:--|
+| Data Science & Analytics Intern | Developers Arena | 2025 · 3 months |
+
+<sub>Research roles are listed under Research Journey.</sub>
+
+### 06 · Achievements & Recognition
+
+| Event | Result |
+|:--|:--|
+| **DeepHack**, VIT | 1st Place |
+| **CogniVIT**, The Invictus / MarkItUp | 2nd Place |
+| **Spark Tank** | Finalist |
+
+### 07 · Future Research Direction
+
+> **2027–2028 · Ambitions, not yet completed**
+
+| Research | Engineering | Contribution |
+|:--|:--|:--|
+| Research internships, including international opportunities<br>Advanced computer vision<br>Multimodal AI and vision-language models<br>Graph neural networks and advanced architectures | Large-scale intelligent vision systems<br>MLOps and production-grade AI<br>Scalable AI engineering | Research publications<br>Open-source research contributions<br>Patent-oriented innovation |
 
 <a id="workflow"></a>
 ## 🧩 How I Build
@@ -64,35 +125,16 @@ flowchart LR
 ```
 
 <a id="projects"></a>
-## 🚀 Featured Projects
+## 🚀 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🚚 Delivery ETA Optimization</h3>
-<sub><b>LOGISTICS · GRAPH ANALYTICS</b></sub>
-<p>Predicts delivery ETAs, identifies bottleneck hubs, optimizes routes with Dijkstra/A* and monitors SLA breaches.</p>
-<p><b>Result:</b> 96%+ accuracy with Gradient Boosting</p>
-<code>Python</code> <code>Graph Analytics</code> <code>Streamlit</code>
-</td>
-<td width="50%" valign="top">
-<h3>🏥 Hospital Bed Prediction</h3>
-<sub><b>HEALTHCARE · FORECASTING</b></sub>
-<p>Forecasts ICU, ward and emergency bed demand and presents occupancy on a live dashboard.</p>
-<p><b>Result:</b> 90% average accuracy</p>
-<code>XGBoost</code> <code>Random Forest</code> <code>Prophet</code> <code>Streamlit</code>
-</td>
-</tr>
-</table>
-
-### More Work
-
-| Project | Domain | Summary | Technology |
-|:--|:--|:--|:--|
-| **Campus Eye** | Smart campus | Real-time traffic-violation detection with automated event logging | YOLOv8, OpenCV, FastAPI |
-| **Brain Tumor Detection** | Medical imaging | MRI classification that flags tumor regions to support screening | TensorFlow, CNN |
-| **Smoking Detection** | Public safety | Real-time detection of smoking from camera feeds | OpenCV, YOLO |
-| **Onion Grading** | Agriculture | Automated grading by size and surface defects | OpenCV, CNN |
+| # | Project | What It Does | Tech Stack | Result |
+|:-:|:--|:--|:--|:-:|
+| 01 | 🚚 **Delivery ETA Optimization**<br><sub>Logistics</sub> | Predicts ETAs, optimizes routes (Dijkstra/A*) and monitors SLA breaches | Python<br>Graph Analytics<br>Streamlit | **96%+**<br><sub>accuracy</sub> |
+| 02 | 🩺 **ClinicTrack**<br><sub>Portable Clinic Analytics</sub> | Counts visitors, tracks occupancy and recognizes doctors in portable clinics | YOLO26s<br>ByteTrack<br>InsightFace | **90.32%**<br><sub>person-detection F1</sub> |
+| 03 | 👁️ **Campus Eye**<br><sub>Smart Campus</sub> | Detects traffic violations in real time and logs events automatically | YOLOv8<br>OpenCV<br>FastAPI | — |
+| 04 | 🧠 **Brain Tumor Detection**<br><sub>Medical Imaging</sub> | Classifies MRI scans to flag tumor regions for screening support | TensorFlow<br>CNN | — |
+| 05 | ✍️ **[LaTeX Agent](https://github.com/kanth071/latex_agent)**<br><sub>Research Tooling</sub> | ResearchWrite AI, a VS Code academic writing assistant that protects LaTeX structure while editing | JavaScript<br>VS Code API<br>Groq | **43/43**<br><sub>tests, per repo</sub> |
+| 06 | 🚭 **Smoking Detection**<br><sub>Public Safety</sub> | Detects smoking from camera feeds in real time | OpenCV<br>YOLO | — |
 
 <a id="stack"></a>
 ## 🛠️ Stack
