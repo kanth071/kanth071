@@ -7,7 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanth071)
 
-**[About](#about) · [Journey](#journey) · [Projects](#projects) · [Stack](#stack) · [Activity](#activity) · [Collaborate](#collaborate)**
+<img width="100%" src="./assets/highlights.svg" alt="Research Intern at IIT Ropar, CGPA 8.78 out of 10, 4+ internships, open to research internships"/>
+
 
 </div>
 
