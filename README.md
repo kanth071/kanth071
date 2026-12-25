@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanth071)
 
-**[About](#about) · [Journey](#journey) · [Projects](#projects) · [Stack](#stack) · [Activity](#activity) · [Goals](#next)**
+**[About](#about) · [Journey](#journey) · [Projects](#projects) · [Stack](#stack) · [Activity](#activity) · [Collaborate](#collaborate)**
 
 </div>
 
@@ -42,6 +42,26 @@ timeline
 - **When a model would not converge,** the answer was patience: inspect the data, simplify, and change one variable at a time.
 - **When accuracy stalled,** I learned to ask whether another percent would matter to a real user.
 - **When a notebook was not enough,** I started learning APIs, deployment and system design.
+
+<a id="interests"></a>
+## 🔬 Research Interests
+
+| 👁️ Computer Vision | 🕸️ Graph Machine Learning | 🏥 Applied AI |
+|:--|:--|:--|
+| Detection, classification and visual quality grading | Relational data, network analysis and route optimization | Healthcare, logistics, agriculture and campus safety |
+
+<a id="workflow"></a>
+## 🧩 How I Build
+
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Explore the data]
+    B --> C[Build a baseline]
+    C --> D[Improve the model]
+    D --> E[Test and analyze errors]
+    E --> F[Deploy with an API or dashboard]
+    E -. learn and repeat .-> B
+```
 
 <a id="projects"></a>
 ## 🚀 Projects
@@ -87,6 +107,21 @@ Quality grading by size and surface defects for automated sorting.<br><br>
 </tr>
 </table>
 
+<details>
+<summary><b>🔎 Project deep dive: problems and solutions</b></summary>
+<br>
+
+| Project | Problem | Solution |
+|:--|:--|:--|
+| Delivery ETA | Late deliveries and hidden bottlenecks | ETA prediction, hub analysis and route optimization |
+| Bed Prediction | Uncertain hospital bed demand | Forecasting with a live occupancy view |
+| Campus Eye | Manual monitoring is slow | Automated violation detection and event logs |
+| Brain Tumor Detection | Screening needs decision support | MRI classification that flags tumor regions |
+| Smoking Detection | Hard to watch every camera | Real-time detection from video feeds |
+| Onion Grading | Manual sorting is inconsistent | Vision-based size and defect grading |
+
+</details>
+
 <a id="stack"></a>
 ## 🛠️ Stack
 
@@ -103,27 +138,37 @@ Quality grading by size and surface defects for automated sorting.<br><br>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kanth071&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution chart"/>
 
 <img src="https://streak-stats.demolab.com/?user=kanth071&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
+<img width="100%" src="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+
 </div>
 
-<a id="next"></a>
-## 🎯 Goals for 2027
+<a id="collaborate"></a>
+## 🤝 Let's Build Together
 
-| Goal | Focus |
+| If you are... | I can contribute to... |
 |:--|:--|
-| 🔬 **Go deeper in research** | Computer vision and graph-based ML |
-| ⚙️ **Ship to production** | MLOps, APIs and scalable deployment |
-| 🌍 **Give back** | More consistent open-source contributions |
-| 🤝 **Collaborate** | Projects and internships with real-world impact |
+| 🧑‍🔬 A researcher | Experiments in computer vision and graph ML |
+| 🏢 A team hiring interns | Model development, APIs and dashboards |
+| 🌍 An open-source maintainer | AI/ML features, fixes and documentation |
+| 🎓 A fellow student | Project ideas, Python for ML and hackathons |
 
-**Have an idea or an opportunity?** [Let's talk on LinkedIn](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b).
+<details>
+<summary><b>💬 Ask me about</b></summary>
+<br>
 
----
+Computer Vision · Deep Learning · Graph Analytics · Python for ML · Building student projects
+
+</details>
 
 <div align="center">
+
+[![Message me on LinkedIn](https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
+
+---
 
 ## ✨ *“Face the failure until the failure fails to face you.”*
 
