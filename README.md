@@ -59,7 +59,7 @@ flowchart LR
 | 02 | 🩺 **ClinicTrack**<br><sub>Portable Clinic Analytics</sub> | Counts visitors, tracks occupancy and recognizes doctors in portable clinics | YOLO26s<br>ByteTrack<br>InsightFace | **90.32%**<br><sub>person-detection F1</sub> |
 | 03 | 👁️ **Campus Eye**<br><sub>Smart Campus</sub> | Detects traffic violations in real time and logs events automatically | YOLOv8<br>OpenCV<br>FastAPI | — |
 | 04 | 🧠 **Brain Tumor Detection**<br><sub>Medical Imaging</sub> | Classifies MRI scans to flag tumor regions for screening support | TensorFlow<br>CNN | — |
-| 05 | ✍️ **[LaTeX Agent](https://github.com/kanth071/latex_agent)**<br><sub>Research Tooling</sub> | ResearchWrite AI, a VS Code academic writing assistant that protects LaTeX structure while editing | JavaScript<br>VS Code API<br>Groq | **43/43**<br><sub>tests, per repo</sub> |
+| 05 | ✍️ **LaTeX Agent**<br><sub>Research Tooling</sub> | ResearchWrite AI, a VS Code academic writing assistant that protects LaTeX structure while editing | JavaScript<br>VS Code API<br>Groq | **43/43**<br><sub>tests, per repo</sub> |
 | 06 | 🚭 **Smoking Detection**<br><sub>Public Safety</sub> | Detects smoking from camera feeds in real time | OpenCV<br>YOLO | — |
 
 <a id="stack"></a>
