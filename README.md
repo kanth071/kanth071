@@ -7,29 +7,23 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanth071)
 
-**[About](#about) · [Journey](#journey) · [Projects](#projects) · [Stack](#stack) · [Activity](#activity)**
+**[About](#about) · [Journey](#journey) · [Projects](#projects) · [Stack](#stack) · [Activity](#activity) · [Goals](#next)**
 
 </div>
 
 <a id="about"></a>
 ## 👨‍💻 About
 
-```python
-class LakshmiKanth:
-    education = "B.Tech, AI & ML · Vishnu Institute of Technology"
-    cgpa      = 8.78
-    research  = ["VLED Lab, IIT Ropar", "Graph ML, IIT Guwahati"]
-    focus     = ["Computer Vision", "Deep Learning", "Graph Analytics"]
-    learning  = ["MLOps", "System Design", "Model Deployment"]
-    open_to   = ["AI/ML Internships", "Open-Source Collaboration"]
-```
+I am an **AI & ML undergraduate** at Vishnu Institute of Technology who likes turning research ideas into systems people can use. My work sits where **computer vision, deep learning and graph analytics** meet real problems in healthcare, logistics, agriculture and public safety.
 
-<div align="center">
+| | |
+|:--|:--|
+| 🎓 **Education** | B.Tech in AI & ML · CGPA **8.78/10** |
+| 🔬 **Research** | VLED Lab, IIT Ropar · Graph ML at IIT Guwahati |
+| 🌱 **Learning** | MLOps · System Design · Model Deployment |
+| 🤝 **Open to** | AI/ML internships and open-source collaboration |
 
-| 🏅 Google BigCode Program | 🚀 SparkTank Finalist | 🌐 Aspire Leaders Finalist | 💼 4+ Internships |
-|:-:|:-:|:-:|:-:|
-
-</div>
+**Recognition:** Google BigCode Program · SparkTank Finalist · Aspire Leaders Finalist · 4+ Internships
 
 <a id="journey"></a>
 ## 🧭 Journey
@@ -48,8 +42,6 @@ timeline
 - **When a model would not converge,** the answer was patience: inspect the data, simplify, and change one variable at a time.
 - **When accuracy stalled,** I learned to ask whether another percent would matter to a real user.
 - **When a notebook was not enough,** I started learning APIs, deployment and system design.
-
-> *Face the failure until the failure fails to face you.*
 
 <a id="projects"></a>
 ## 🚀 Projects
@@ -111,17 +103,29 @@ Quality grading by size and surface defects for automated sorting.<br><br>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kanth071&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanth071&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kanth071&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 
 <img src="https://streak-stats.demolab.com/?user=kanth071&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/kanth071/kanth071/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
-</picture>
+</div>
 
-### 🤝 Open to research, internships and AI/ML collaborations
+<a id="next"></a>
+## 🎯 Goals for 2027
+
+| Goal | Focus |
+|:--|:--|
+| 🔬 **Go deeper in research** | Computer vision and graph-based ML |
+| ⚙️ **Ship to production** | MLOps, APIs and scalable deployment |
+| 🌍 **Give back** | More consistent open-source contributions |
+| 🤝 **Collaborate** | Projects and internships with real-world impact |
+
+**Have an idea or an opportunity?** [Let's talk on LinkedIn](https://www.linkedin.com/in/lakshmi-kanth-pulipaka-6957b932b).
+
+---
+
+<div align="center">
+
+## ✨ *“Face the failure until the failure fails to face you.”*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2EC4B6,50:1F6FEB,100:0D1117&height=120&section=footer" alt=""/>
 
