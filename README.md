@@ -23,93 +23,18 @@ I am an **AI & ML undergraduate** at Vishnu Institute of Technology who likes tu
 | 🌱 **Learning** | MLOps · System Design · Model Deployment |
 | 🤝 **Open to** | AI/ML internships and open-source collaboration |
 
-**Recognition:** Google BigCode Program · SparkTank Finalist · Aspire Leaders Finalist · 4+ Internships
-
 <a id="journey"></a>
 ## Journey
 
-*Academic foundations → Technical development → Research experience → Research contributions → Advanced AI research and engineering*
+<div align="center">
+<img width="100%" src="./assets/journey.svg" alt="Journey: 2024 foundations, 2025 applied AI, 2026 research at IIT Ropar and IIT Guwahati, 2027 onward future goals"/>
+</div>
 
-### 01 · Journey Overview
+### Achievements & Recognition
 
-```mermaid
-flowchart TD
-    A["<b>2024 · FOUNDATIONS</b><br/>Programming, mathematics and problem solving"]
-    B["<b>2025 · TECHNICAL EVOLUTION</b><br/>Machine learning, deep learning and computer vision"]
-    C["<b>2026 · RESEARCH AND INNOVATION</b><br/>IIT Ropar · IIT Guwahati<br/>Three research manuscripts"]
-    D["<b>2027–2028 · FUTURE DIRECTION</b><br/>Research internships · Advanced AI research<br/>Production-grade engineering"]
-    A --> B --> C -.-> D
-
-    classDef done fill:#161B22,stroke:#8B949E,color:#E6EDF3,stroke-width:1px
-    classDef key fill:#0D2240,stroke:#58A6FF,color:#FFFFFF,stroke-width:4px
-    classDef future fill:#0D1117,stroke:#8B949E,color:#C9D1D9,stroke-dasharray:6 4
-    class A,B done
-    class C key
-    class D future
-```
-
-<sub>Solid line: completed or in progress · Dashed line: future ambition</sub>
-
-### 02 · Academic & Technical Evolution
-
-**B.Tech, Artificial Intelligence and Machine Learning** · Vishnu Institute of Technology, Bhimavaram · 2024–2028
-
-| Stage | Focus | Capabilities |
-|:--|:--|:--|
-| **2024**<br>Foundations | Building computational, mathematical and programming strength | Python, C, Java fundamentals, mathematics and statistics, data structures and algorithms, problem solving, first exploration of AI/ML |
-| **2025**<br>Applied AI | Moving from theory to practical model development | Machine learning, deep learning, CNNs, computer vision, image processing, OpenCV, NumPy, Pandas, scikit-learn, experimentation |
-| **2026**<br>Research | Specializing in intelligent vision and research methods | Object detection and tracking (YOLO, ByteTrack, SORT), face recognition (InsightFace, ArcFace), Vision Transformers, medical image analysis, graph ML, model evaluation |
-
-### 03 · Research Journey
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub><b>2026 · RESEARCH INTERNSHIP</b></sub><br>
-<b>IIT Ropar · VLED Lab</b><br><br>
-Research internship with contributions to open-source AI/ML.
-</td>
-<td width="50%" valign="top">
-<sub><b>2026 · SUMMER PROJECTS</b></sub><br>
-<b>IIT Guwahati</b><br><br>
-Graph machine learning research on large-scale relational data.
-</td>
-</tr>
-</table>
-
-**Interests:** Computer Vision · Deep Learning · Intelligent Vision Systems · Medical Image Analysis · Graph Machine Learning · Real-Time Detection and Tracking · Advanced Neural Architectures · Scalable AI Systems
-
-### 04 · Research Publications
-
-| Paper | Domain | Status | Year | Link |
-|:--|:--|:--|:-:|:-:|
-| **ClinicTrack:** Portable Clinic Visitor Intelligence | Computer vision for healthcare operations | Manuscript · status to be confirmed | 2026 | To be added |
-| **Detecting Copy-Move Tampering in Digital Images through a Fused SIFT and Siamese Convolutional Network Pipeline** | Digital image forensics | Manuscript · status to be confirmed | 2026 | To be added |
-| **OralGrade:** oral cancer histopathological grade classification | Medical image analysis | Manuscript · status to be confirmed | 2026 | To be added |
-
-### 05 · Professional Experience
-
-| Role | Organization | Period |
-|:--|:--|:--|
-| Data Science & Analytics Intern | Developers Arena | 2025 · 3 months |
-
-<sub>Research roles are listed under Research Journey.</sub>
-
-### 06 · Achievements & Recognition
-
-| Event | Result |
-|:--|:--|
-| **DeepHack**, VIT | 1st Place |
-| **CogniVIT**, The Invictus / MarkItUp | 2nd Place |
-| **Spark Tank** | Finalist |
-
-### 07 · Future Research Direction
-
-> **2027–2028 · Ambitions, not yet completed**
-
-| Research | Engineering | Contribution |
-|:--|:--|:--|
-| Research internships, including international opportunities<br>Advanced computer vision<br>Multimodal AI and vision-language models<br>Graph neural networks and advanced architectures | Large-scale intelligent vision systems<br>MLOps and production-grade AI<br>Scalable AI engineering | Research publications<br>Open-source research contributions<br>Patent-oriented innovation |
+<div align="center">
+<img width="100%" src="./assets/achievements.svg" alt="Research Intern at IIT Ropar, Graph ML research at IIT Guwahati, DeepHack 1st place, CogniVIT 2nd place, Spark Tank and Aspire Leaders finalist, Google BigCode Program, Developers Arena internship"/>
+</div>
 
 <a id="workflow"></a>
 ## 🧩 How I Build
